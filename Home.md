@@ -16,3 +16,5 @@ To upload the commands, you need to start the bot manually (not using a npm scri
 The available options are:
 - '-l': upload the commands to the dev server.
 - '-L': upload the commands to all the servers.
+
+[How to create a plugin](./Create-a-plugin)
