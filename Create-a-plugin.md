@@ -16,12 +16,9 @@ export async function execute(your_event_args, client: Bot) {
 
 ### Javascript
 ```
-async function execute(your_event_args, client) {
-}
+export const name = 'your_event_name';
 
-module.exports = {
-    name: 'your_event_name',
-    execute
+export async function execute(your_event_args, client) {
 }
 ```
 
@@ -45,14 +42,9 @@ export async function execute(interaction: CommandInteraction, client: Bot) {
 ```
 import { SlashCommandBuilder } from 'discord.js';
 
-const command = new SlashCommandBuilder();
+export const command = new SlashCommandBuilder();
 
-async function execute(interaction, client) {
-}
-
-module.exports = {
-    data: command,
-    execute
+export async function execute(interaction, client) {
 }
 ```
 
