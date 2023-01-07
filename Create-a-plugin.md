@@ -1,7 +1,7 @@
-In order to create a plugin, you only need to add a folder in the `src/plugins` folder.
+In order to create a plugin, you only need to add a folder in the `src/plugins` folder.  
 
 ## Create an event listener
-If you do not have an `events` folder in your plugin, then create it.
+If you do not have an `events` folder in your plugin, then create it.  
 Then you only need to create a new file with a name of your choice (name it after the event as it is easier to know what it does) and add the following template in it.
 
 ### Typescript
@@ -25,10 +25,10 @@ module.exports = {
 }
 ```
 
-The `client` parameter is optionnal and can be removed from the function definition.
+The `client` parameter is optionnal and can be removed from the function definition.  
 
 ## Create a command
-The process to create a command is the same than for an event.
+The process to create a command is the same than for an event.  
 You need to create a `commands` folder in your plugin and then add a file for your command and fill it with the following template.
 ### Typescript
 ```
