@@ -10,3 +10,12 @@ Once you have your repository created and cloned on your pc, you need to install
 You just need to start `npm install` to install them.
 
 You then need to add your bot's token to the config.json file and add the id of the server that you will use to develop the bot and you can start the bot.
+
+# Upload the commands to discord.
+To upload the commands, you need to start the bot manually (not using a npm script) with `node dist/index.js [option]` (you need to be in the root folder of the project).
+The available options are:
+- '-l': upload the commands to the dev server.
+- '-L': upload the commands to all the servers.
+
+# Create a plugin
+TODO
