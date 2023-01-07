@@ -55,3 +55,25 @@ module.exports = {
     execute
 }
 ```
+
+
+## Add the init file
+The `init.ts` or `init.js` file is a file that contains some variables and an initialization function that will be interpreted by the bot when the plugins are loaded.  
+### Typescript
+```
+import { Bot } from '@lib/bot';
+
+export const enabled = true;
+
+export async function init(client: Bot) {
+}
+
+```
+
+### Javascript
+```
+export const enabled = true;
+
+export async function init(client) {
+}
+```
