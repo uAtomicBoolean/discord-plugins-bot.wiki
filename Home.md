@@ -7,7 +7,8 @@ To do this, you need to click on 'Use this template' on the main page of this re
 ![image](https://user-images.githubusercontent.com/57876297/211160062-b8c27e01-806e-4dea-b27f-859a894e6e46.png)
 
 Once you have your repository created and cloned on your pc, you need to install all the modules used by the template.
-You just need to start `npm install` to install them.
+You just need to start `npm install` to install them.  
+It is hugely recommended to update the packages to avoid any vulnerabilities.  
 
 You then need to add your bot's token to the config.json file and add the id of the server that you will use to develop the bot and you can start the bot.
 
