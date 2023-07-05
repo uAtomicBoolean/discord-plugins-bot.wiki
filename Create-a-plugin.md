@@ -1,4 +1,4 @@
-In order to create a plugin, you only need to add a folder in the `src/plugins` folder.  
+In order to create a plugin, you only need to add a folder in the `src/plugins` folder (ex: levels).  
 
 ## Create an event listener
 If you do not have an `events` folder in your plugin, then create it.  
