@@ -32,7 +32,7 @@ You need to create a `commands` folder in your plugin and then add a file for yo
 import { Bot } from '@lib/bot';
 import { SlashCommandBuilder } from 'discord.js';
 
-export const data = new SlashCommandBuilder();
+export const command = new SlashCommandBuilder();
 
 export async function execute(interaction: CommandInteraction, client: Bot) {
 }
@@ -50,7 +50,7 @@ export async function execute(interaction, client) {
 
 
 ## Add the init file
-The `init.ts` or `init.js` file is a file that contains some variables and an initialization function that will be interpreted by the bot when the plugins are loaded.  
+The `init.ts` or `init.js` file is a file that contains some variables and an initialization function that will be interpreted by the bot while loading the plugins. This function is optionnal.  
 ### Typescript
 ```ts
 import { Bot } from '@lib/bot';
