@@ -22,7 +22,7 @@ export async function execute(your_event_args, client) {
 }
 ```
 
-The `client` parameter is optionnal and can be removed from the function definition.  
+The `client` parameter is optionnal and can be removed from the function definition for both languages.  
 
 ## Create a command
 The process to create a command is the same than for an event.  
