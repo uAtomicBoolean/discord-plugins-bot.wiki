@@ -5,7 +5,7 @@ If you do not have an `events` folder in your plugin, then create it.
 Then you only need to create a new file with a name of your choice (name it after the event as it is easier to know what it does) and add the following template in it.
 
 ### Typescript
-```
+```ts
 import { Bot } from '@lib/bot';
 
 export const name = 'your_event_name';
