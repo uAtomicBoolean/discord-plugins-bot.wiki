@@ -47,4 +47,4 @@ If you try to create a new handler for this event, the bot will stop the executi
 It does this to avoid a bug where the interactions are executed multiple times because of multiple `interactionCreate` events handler.  
 However, an handler for this event is already present in the `base` plugin and you can modify it to add other interactions as it only executes the application commands.  
 
-If you still want to create new handlers, you can pass the `CHECK_INTERACTION_CREATE_HANDLER` constant to `false` in the `lib/bot.ts` file. It will remove the check when loading the plugins hence allowing you to add a `interactionCreate` event handler in your plugins.
+If you still want to create new handlers, you can pass the `CHECK_INTERACTION_CREATE_HANDLER` constant to `false` in the `lib/config.ts` file. It will remove the check when loading the plugins hence allowing you to add a `interactionCreate` event handler in your plugins.
